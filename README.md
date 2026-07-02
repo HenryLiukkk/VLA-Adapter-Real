@@ -1,5 +1,5 @@
 
-### The  real-world ALOHA system implementation of **VLA-Adapter**.
+### The Real-World ALOHA System Implementation of **VLA-Adapter**.
 
 ## 🎥 Real-World Demonstrations
 
